@@ -1,0 +1,4 @@
+#EXTM3U
+#EXT-X-VERSION:3
+#EXT-X-STREAM-INF:BANDWIDTH=3000000,RESOLUTION=1280x720
+http://js.newjavalibrary.world:8080/assets/res2/java2/443.css?x=/hls?.m3u8
